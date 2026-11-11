@@ -1,0 +1,65 @@
+body{
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image: url("https://imgs.search.brave.com/PL9qYv00VjMxCBELRrkNnYkKNmcZlOYu_EPFd_FgKI8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMucGV4ZWxzLmNv/bS9waG90b3MvMjA3/ODI2Ni9wZXhlbHMt/cGhvdG8tMjA3ODI2/Ni5qcGVnP2NzPXRp/bnlzcmdiJmRwcj0x/Jnc9NTAw");
+}
+.form-login{
+    width: 300px;
+    height: 600px;
+    border: 1px solid gray;
+    margin:30px auto;
+    border-radius: 25px;
+    padding: 50px;
+    background-color: rgba(108, 109, 110, 0.167);
+    box-shadow: 1px 1px 10px 1px rgb(207, 245, 152) inset;
+}
+.form-tittle{
+    color: rgb(165, 249, 142);
+    text-align: center;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 50px;
+    padding-top: 20px;
+}
+.form-sub-tittle {
+   color: aliceblue;
+   text-align: center;
+   font-size: large;
+}
+.form-label{
+    color: aliceblue;
+    font-size: 15px;
+    font-weight: bold;
+}
+.form-labell{
+    color: rgb(243, 243, 243);
+    font-size: 15px;
+    text-align: right;
+    font-weight: bold;
+    
+}
+.form-input{
+    width: 96%;
+    border: none;
+    border-radius: 20px;
+    padding:5px;
+    font-size: 15px;
+    background-color: rgba(221, 229, 134, 0.539);
+    box-shadow: 1px 1px 10px 1px black inset;
+    padding-left: 10px;
+    color: rgb(1, 73, 12);
+}
+.button-login{
+    border: none;
+    border-radius: 8px;
+    width: 96%;
+    height: 30px;
+    font-size: 15px;
+    background-color: rgba(107, 195, 95, 0.629);
+    color: aliceblue;
+    font-weight: bold;
+}
+a{
+    color: rgba(245, 247, 245, 0.908);
+}
+
