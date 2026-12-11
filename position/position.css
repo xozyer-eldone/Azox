@@ -1,0 +1,45 @@
+body {
+    margin: 0%;
+    padding: 0%;
+}
+
+.navbar-fixed {
+    background-color: rgb(0, 255, 0);
+    width: 100%;
+    position: fixed;
+    top: 0%;
+    height: 50px;
+    z-index: 50;
+}
+
+.main {
+    background-color: aqua;
+    width: 1200px;
+    margin: 60px auto;
+   
+}
+.card{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 10px;
+    background-color: aquamarine;
+}
+.card-image{
+    overflow: hidden;
+}
+.image img{
+    object-fit: cover;
+    width: 100%;
+}
+.sticky {
+    background-color: blue;
+    position: sticky;
+    top: 55px;
+    height: 50px;
+
+}
+
+/* button:active {
+    color: rgb(255, 0, 0);
+    background-color: blue; 
+} */
